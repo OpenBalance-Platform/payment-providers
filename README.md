@@ -22,4 +22,4 @@ Neoclouds have GPU capacity sitting idle. AI agents want to buy it, but every pr
 - **In design:** the rail conformance test and the rulebook (admission, suspension, payments in flight).
 - **Not yet:** real money. It starts after a legal review, with known parties and low caps.
 
-Contact: john@openbalance.com
+Contact: providers@openbalance.com
